@@ -1,3 +1,3 @@
 Maybe Babylon iluminati is a seven headed ten horned with ten crowns on its head. Sheman.
 https://www.google.com/amp/s/www.biblegateway.com/passage/%3Fsearch%3DRevelation%2B18%26version%3DNKJV%26interface%3Damp
-Seven head seven pillars and seven churches don't try to pin point to one person Babylon took down a lot over a long period of time and Babylon is scary I don't know exactly how they made the Hebrew and Jews and Indians or even Mexican woman suffer like that.
+Seven head seven pillars and seven churches don't try to pin point to one person Babylon took down a lot over a long period of time and Babylon is scary I don't know exactly how they made the Hebrew and Jews and Indians or even Mexican woman suffer like that. Why do middle eastern associate Indian to Babylon who put that in there heads?
