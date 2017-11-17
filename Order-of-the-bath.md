@@ -1,0 +1,1 @@
+I come to the conclusion the Dutch white man or Indian Indian Mexican woman are rightous enough to have a capital vice verses or in one idk
