@@ -1,0 +1,1 @@
+https://en.m.wikipedia.org/wiki/The_Holocaust This isn't the beginning of the money it's the begining of the spirit banking system.
