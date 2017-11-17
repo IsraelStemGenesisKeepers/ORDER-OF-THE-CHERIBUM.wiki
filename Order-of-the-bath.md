@@ -1,1 +1,1 @@
-I come to the conclusion the Dutch white man or Indian Mexican woman are rightous enough to have a capital vice verses or in one idk
+I come to the conclusion the Dutch white man or Indian Mexican woman are rightous enough to have a capital vice versa s or in one idk if they don't stop what there doing I'll make to capital for them I have both bloodlines 
