@@ -1,1 +1,1 @@
-I can turn the planet up side down in one day but all in gods timing 
+I can turn the planet up side down in one day but all in gods timing if I die god have mercy on my soul I pray I die in peace Hail Mary 
