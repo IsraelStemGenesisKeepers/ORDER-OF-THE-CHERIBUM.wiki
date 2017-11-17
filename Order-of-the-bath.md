@@ -16,3 +16,5 @@ http://biblehub.com/proverbs/17-22.htm
 I think coke has always been around like Ivory Coast idk and wine at celebrations is fun this is gods view. God is not close to crushed evil people imagine if I said he sacrifices evil people crushed but evil. He said he was close to the crushed spirits he isn't close to evil ones though. It scares me what's evil and what's crushed? David killed a loyal soldier over a woman but how sad he lost a son. 
 
 Dcfs gave my kids to another woman in the most ilegal way and I'm married they asked for child support five times already. My ex makes good money they took my medical I get no alimony and I'm still married what exactly is dcfs trying to generate. The other woman is girl friend kids from other dads and don't work lol
+
+BACKFIRE GENERATING DEVASTATION ILUM
