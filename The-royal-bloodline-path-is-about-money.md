@@ -1,1 +1,1 @@
-https://en.m.wikipedia.org/wiki/The_Holocaust This isn't the beginning of the money it's the begining of the spirit banking system.
+https://en.m.wikipedia.org/wiki/The_Holocaust This isn't the beginning of the money it's the begining of the spirit banking system. https://en.m.wikipedia.org/wiki/Jews Who are the Jews and why are they so hated is it cause they always want there royaltys?
