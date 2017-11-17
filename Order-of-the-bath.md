@@ -14,3 +14,5 @@ What's a sober ALGORTHMIA the truth but does it have to be the hard truth?
 A crushed spirit if bad for your bones the sober truth means your not a drug addict and it's the reality of life you die one day I think the closer you are to god the easyer it is to except that. People you to live 900 years but that was at a way different time look at the air quality of our planet also the joy of experiencing life but I don't know I just trust god and worry about the spirit side to.
 http://biblehub.com/proverbs/17-22.htm
 I think coke has always been around like Ivory Coast idk and wine at celebrations is fun this is gods view. God is not close to crushed evil people imagine if I said he sacrifices evil people crushed but evil. He said he was close to the crushed spirits he isn't close to evil ones though. It scares me what's evil and what's crushed? David killed a loyal soldier over a woman but how sad he lost a son. 
+
+Lodcfs gave my kids to another woman in the most ilegal way and I'm married they asked for child support five times already. My ex makes good money they took my medical I get no alimony and I'm still married what exactly is dcfs trying to generate 
