@@ -13,3 +13,4 @@ I can freaked rescue people when Hollywood stops taking advantage of me or us
 What's a sober ALGORTHMIA the truth but does it have to be the hard truth?
 A crushed spirit if bad for your bones the sober truth means your not a drug addict and it's the reality of life you die one day I think the closer you are to god the easyer it is to except that. People you to live 900 years but that was at a way different time look at the air quality of our planet also the joy of experiencing life but I don't know I just trust god and worry about the spirit side to.
 http://biblehub.com/proverbs/17-22.htm
+I think coke has always been around and wine at celebrations is fun this is gods view. 
