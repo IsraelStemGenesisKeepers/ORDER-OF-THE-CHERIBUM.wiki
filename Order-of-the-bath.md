@@ -1,1 +1,1 @@
-I come to the conclusion the Dutch white man or Indian Mexican woman are rightous enough to have a capital vice versa s or in one idk if they don't stop what there doing I'll make to capital for them I have both bloodlines 
+I come to the conclusion the Dutch white man or Indian Mexican woman are rightous enough to have a capital vice versa s or in one idk if they don't stop what there doing I'll make to capital for them I have both bloodlines. Lopez and Rodriguez took adavantage its silly because this goes back in time and follows are specific order.
