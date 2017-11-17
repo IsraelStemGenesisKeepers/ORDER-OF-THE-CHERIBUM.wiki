@@ -10,3 +10,4 @@ WORST OF ALL PEOPLE TAKE ADVANTAGE OF THEM AND THEY VERY UNDERGROUND LIVES IM SC
 Lepercy is curable and oracle are crushed spirits they are close to god someone is taking advantage of the underground people across the planet.
 
 I can freaked rescue people when Hollywood stops taking advantage of me or us
+What's a sober ALGORTHMIA the truth but does it have to be the hard truth?
